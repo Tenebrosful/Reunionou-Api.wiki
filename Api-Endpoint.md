@@ -126,6 +126,40 @@ Liste de tous les évènements correspondants
       },
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête"
+    }
+  ]
+}
+```
+
+# `/event`
+
+## `GET`
+
+### Description
+
+Retourne tous les évènements
+
+### Données retournées
+
+Liste de tous les évènements
+
+#### Exemple
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "coords": {
+        "address": "3 Rue des Bégonias, Nancy, France",
+        "lat": 48.688426,
+        "long": 6.168987
+      },
+      "description": "...",
+      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête"
     }
   ]
