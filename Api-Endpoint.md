@@ -84,3 +84,36 @@ Liste de tous les évènements correspondants
   ]
 }
 ```
+
+# `/user/:id/joined-event`
+
+## `GET`
+
+### Description
+
+Retourne tous les évènements auxquels participe l'utilisateur correspondant au paramètre `id`
+
+### Données retournées
+
+Liste de tous les évènements correspondants
+
+#### Exemple
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "comeToEvent": false,
+      "coords": {
+        "address": "3 Rue des Bégonias, Nancy, France",
+        "lat": 48.688426,
+        "long": 6.168987
+      },
+      "description": "...",
+      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête"
+    }
+  ]
+}
+```
