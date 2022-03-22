@@ -53,6 +53,20 @@ Utilisateur correspondant
 }
 ```
 
+## `DELETE`
+
+### Description
+
+Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
+
+# `/user/:id/restore`
+
+## `POST`
+
+### Description
+
+Restaure l'utilisateur correspondant au paramètre `id` s'il a été solf-delete
+
 # `/user/:id/self-event`
 
 ## `GET`
