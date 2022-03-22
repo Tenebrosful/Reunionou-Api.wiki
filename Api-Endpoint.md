@@ -4,11 +4,29 @@
 
 ### Description
 
-Return all users
+Retourne tous les utilisateurs
 
-### Response Data
+### Données retournées
 
-Array of all users
+Liste de tous les utilisateurs
+
+#### Exemple
+
+```json
+{
+  "count": 1,
+  "users": [
+    {
+      "createdAt": "2022-03-21T16:44:40.000Z",
+      "default_event_mail": null,
+      "id": "339768db-a936-11ec-baf8-0242ac160002",
+      "last_connexion": "2022-03-21T16:44:40.000Z",
+      "updatedAt": "2022-03-22T12:49:25.000Z",
+      "username": "michel43"
+    }
+  ]
+}
+```
 
 # `/user/:id`
 
@@ -16,11 +34,24 @@ Array of all users
 
 ### Description
 
-Return user corresponding to the `id` param
+Retourne l'utilisateur correspondant au paramètre `id`
 
-### Response Data
+### Données retournées
 
-User data
+Utilisateur correspondant
+
+#### Exemple
+
+```json
+{
+  "createdAt": "2022-03-21T16:44:40.000Z",
+  "default_event_mail": null,
+  "id": "339768db-a936-11ec-baf8-0242ac160002",
+  "last_connexion": "2022-03-21T16:44:40.000Z",
+  "updatedAt": "2022-03-22T12:49:25.000Z",
+  "username": "michel43"
+}
+```
 
 # `/user/:id/self-event`
 
@@ -28,8 +59,28 @@ User data
 
 ### Description
 
-Return all events that own the user corresponding to the `id` param
+Retourne tous les évènements où l'utilisateur correspondant au paramètre `id` est propriétaire
 
-### Response Data
+### Données retournées
 
-Array of all events of the user
+Liste de tous les évènements correspondants
+
+#### Exemple
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "coords": {
+        "address": "3 Rue des Bégonias, Nancy, France",
+        "lat": 48.688426,
+        "long": 6.168987
+      },
+      "description": "...",
+      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête"
+    }
+  ]
+}
+```
