@@ -28,6 +28,26 @@ Liste de tous les utilisateurs
 }
 ```
 
+## `POST`
+
+### Description
+
+Créé un nouvel utilisateur
+
+### Request Body Example
+
+  ```json
+  {
+    "default_email": "test@test.fr", //Optional
+    "password": "incroyablemdp",
+    "username": "jean-marc",
+  }
+  ```
+
+### Response Data
+
+Nouvel utilisateur créé
+
 # `/user/:id`
 
 ## `GET`
