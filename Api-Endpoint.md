@@ -472,6 +472,12 @@ Retourne l'évènement correspondant au paramètre `id`
 }
 ```
 
+## `DELETE`
+
+### Description
+
+Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
+
 # `/event/:id/comments`
 
 ## `GET`
