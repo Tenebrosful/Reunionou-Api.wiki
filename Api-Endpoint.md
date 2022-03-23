@@ -117,7 +117,8 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
-      "description": "desc",
+      "date": "2022-03-21T16:44:40.000Z",
+      "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête"
@@ -138,6 +139,7 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
+      "date": "2022-03-21T16:44:40.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
@@ -187,6 +189,7 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
+      "date": "2022-03-21T16:44:40.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
@@ -209,6 +212,7 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
+      "date": "2022-03-21T16:44:40.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
@@ -251,6 +255,7 @@ Liste de tous les évènements
         "lat": 48.688426,
         "long": 6.168987
       },
+      "date": "2022-03-21T16:44:40.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
@@ -281,6 +286,7 @@ Retourne l'évènement correspondant au paramètre `id`
     "lat": 48.688426,
     "long": 6.168987
   },
+  "date": "2022-03-21T16:44:40.000Z",
   "description": "...",
   "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
   "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
