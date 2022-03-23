@@ -390,12 +390,12 @@ Commentaires de l'évènements correspondant
 {
   "comments": [
     {
+      "author_id": "339768db-a936-11ec-baf8-0242ac160002",
       "createdAt": "2022-03-21T16:59:58.000Z",
       "event_id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "id": "56f40716-a938-11ec-baf8-0242ac160002",
       "message": "...",
-      "updatedAt": "2022-03-22T09:16:52.000Z",
-      "user_id": "339768db-a936-11ec-baf8-0242ac160002"
+      "updatedAt": "2022-03-22T09:16:52.000Z"
     }
   ],
   "count": 1
