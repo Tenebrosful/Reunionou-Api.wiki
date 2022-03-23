@@ -448,6 +448,12 @@ Retourne l'évènement correspondant au paramètre `id`
 
 Retourne les commentaiers de l'évènement correspondant au paramètre `id`
 
+### Paramètres
+
+| Clé         | Type    | Description                                         | Exemple          |
+|-------------|---------|-----------------------------------------------------|------------------|
+| embedAuthor | boolean | Retourne les données de l'auteur du commentaire     | embedAuthor=true |
+
 ### Données retournées
 
 Commentaires de l'évènements correspondant
@@ -464,6 +470,30 @@ Commentaires de l'évènements correspondant
       "id": "56f40716-a938-11ec-baf8-0242ac160002",
       "message": "...",
       "updatedAt": "2022-03-22T09:16:52.000Z"
+    }
+  ],
+  "count": 1
+}
+```
+
+`embedAuthor=true`
+
+```json
+{
+  "comments": [
+    {
+      "author_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "createdAt": "2022-03-21T16:59:58.000Z",
+      "event_id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "id": "56f40716-a938-11ec-baf8-0242ac160002",
+      "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis rutrum sapien at quam ultrices condimentum. ",
+      "updatedAt": "2022-03-23T13:13:44.000Z",
+      "author": {
+        "createdAt": "2022-03-21T16:44:40.000Z",
+        "id": "339768db-a936-11ec-baf8-0242ac160002",
+        "updatedAt": "2022-03-23T16:19:52.000Z",
+        "username": "michel43"
+      }
     }
   ],
   "count": 1
