@@ -247,6 +247,12 @@ Liste de tous les évènements correspondants
 
 Retourne tous les évènements
 
+### Paramètres
+
+| Clé        | Type    | Description                                         | Exemple         |
+|------------|---------|-----------------------------------------------------|-----------------|
+| embedOwner | boolean | Retourne les données du propriétaire de l'évènement | embedOwner=true |
+
 ### Données retournées
 
 Liste de tous les évènements
@@ -259,15 +265,48 @@ Liste de tous les évènements
   "events": [
     {
       "coords": {
-        "address": "3 Rue des Bégonias, Nancy, France",
-        "lat": 48.688426,
-        "long": 6.168987
+        "address": "IUT Nancy-Charlemagne, 2Ter Bd Charlemagne, 54000 Nancy",
+        "lat": 48.6835098,
+        "long": 6.1594217
       },
-      "date": "2022-03-21T16:44:40.000Z",
-      "description": "...",
-      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "createdAt": "2022-03-23T14:40:12.000Z",
+      "date": "2022-03-24T10:00:00.000Z",
+      "description": "wow",
+      "id": "24876bb5-3a6f-4d08-93c7-214bf889de5a",
+      "owner_id": null,
+      "title": "Test",
+      "updatedAt": "2022-03-23T14:40:12.000Z",
+      "owner": null
+    }
+  ]
+}
+```
+
+`embedOwner=true`
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "coords": {
+        "address": "IUT Nancy-Charlemagne, 2Ter Bd Charlemagne, 54000 Nancy",
+        "lat": 48.6835098,
+        "long": 6.1594217
+      },
+      "createdAt": "2022-03-23T14:40:12.000Z",
+      "date": "2022-03-24T10:00:00.000Z",
+      "description": "wow",
+      "id": "24876bb5-3a6f-4d08-93c7-214bf889de5a",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
-      "title": "Incroyable fête"
+      "title": "Test",
+      "updatedAt": "2022-03-23T14:45:53.000Z",
+      "owner": {
+        "createdAt": "2022-03-21T16:44:40.000Z",
+        "id": "339768db-a936-11ec-baf8-0242ac160002",
+        "updatedAt": "2022-03-23T14:13:04.000Z",
+        "username": "michel43"
+      }
     }
   ]
 }
