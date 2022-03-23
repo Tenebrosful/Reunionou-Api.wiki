@@ -75,6 +75,12 @@ Restaure l'utilisateur correspondant au paramètre `id` s'il a été solf-delete
 
 Retourne tous les évènements où l'utilisateur correspondant au paramètre `id` est propriétaire
 
+### Paramètres
+
+| Clé          | Type    | Description                                                          | Exemple           |
+|--------------|---------|----------------------------------------------------------------------|-------------------|
+| participants | boolean | Retourne la liste des participants avec les données des utilisateurs | participants=true |
+
 ### Données retournées
 
 Liste de tous les évènements correspondants
@@ -91,9 +97,40 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
+      "description": "desc",
+      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête"
+    }
+  ]
+}
+```
+
+`participants=true`
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "coords": {
+        "address": "3 Rue des Bégonias, Nancy, France",
+        "lat": 48.688426,
+        "long": 6.168987
+      },
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
-      "title": "Incroyable fête"
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête",
+      "participants": [
+        {
+          "comeToEvent": false,
+          "createdAt": "2022-03-21T16:44:40.000Z",
+          "id": "339768db-a936-11ec-baf8-0242ac160002",
+          "updatedAt": "2022-03-23T09:33:18.000Z",
+          "username": "michel43"
+        }
+      ]
     }
   ]
 }
@@ -106,6 +143,12 @@ Liste de tous les évènements correspondants
 ### Description
 
 Retourne tous les évènements auxquels participe l'utilisateur correspondant au paramètre `id`
+
+### Paramètres
+
+| Clé          | Type    | Description                                                          | Exemple           |
+|--------------|---------|----------------------------------------------------------------------|-------------------|
+| participants | boolean | Retourne la liste des participants avec les données des utilisateurs | participants=true |
 
 ### Données retournées
 
@@ -128,6 +171,37 @@ Liste de tous les évènements correspondants
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête"
+    }
+  ]
+}
+```
+
+`participants=true`
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "comeToEvent": false,
+      "coords": {
+        "address": "3 Rue des Bégonias, Nancy, France",
+        "lat": 48.688426,
+        "long": 6.168987
+      },
+      "description": "...",
+      "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Incroyable fête",
+      "participants": [
+        {
+          "comeToEvent": false,
+          "createdAt": "2022-03-21T16:44:40.000Z",
+          "id": "339768db-a936-11ec-baf8-0242ac160002",
+          "updatedAt": "2022-03-23T09:33:18.000Z",
+          "username": "michel43"
+        }
+      ]
     }
   ]
 }
