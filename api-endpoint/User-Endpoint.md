@@ -2,21 +2,21 @@
 
 *Racine: `/api/user`*
 
-## `/`
+## /
 
 *Chemin complet: `/api/user`*
 
 ### `GET`
 
-#### Description
+**Description**
 
 Retourne tous les utilisateurs
 
-#### Données retournées
+**Données retournées**
 
 Liste de tous les utilisateurs
 
-##### Exemple
+**Exemple**
 
 ```json
 {
