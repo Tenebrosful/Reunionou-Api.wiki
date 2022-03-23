@@ -122,6 +122,7 @@ Liste de tous les évènements correspondants
       "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
       "updatedAt": "2022-03-23T12:55:49.000Z"
@@ -146,6 +147,7 @@ Liste de tous les évènements correspondants
       "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
       "updatedAt": "2022-03-23T12:55:49.000Z",
@@ -180,6 +182,7 @@ Liste de tous les évènements correspondants
       "date": "2022-03-23T12:55:49.000Z",
       "description": "desc",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
       "updatedAt": "2022-03-23T12:55:49.000Z",
@@ -229,6 +232,7 @@ Liste de tous les évènements correspondants
       "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
       "updatedAt": "2022-03-23T12:55:49.000Z"
@@ -254,6 +258,7 @@ Liste de tous les évènements correspondants
       "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
       "updatedAt": "2022-03-23T12:55:49.000Z",
@@ -305,6 +310,7 @@ Liste de tous les évènements
       "date": "2022-03-24T10:00:00.000Z",
       "description": "wow",
       "id": "24876bb5-3a6f-4d08-93c7-214bf889de5a",
+      "mail": "test@test.com",
       "owner_id": null,
       "title": "Test",
       "updatedAt": "2022-03-23T14:40:12.000Z",
@@ -330,6 +336,7 @@ Liste de tous les évènements
       "date": "2022-03-24T10:00:00.000Z",
       "description": "wow",
       "id": "24876bb5-3a6f-4d08-93c7-214bf889de5a",
+      "mail": "test@test.com",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Test",
       "updatedAt": "2022-03-23T14:45:53.000Z",
@@ -343,6 +350,33 @@ Liste de tous les évènements
   ]
 }
 ```
+
+## `POST`
+
+### Description
+
+Créé un nouvel évènement
+
+### Request Body Example
+
+  ```json
+  {
+    "coords": {
+      "address": "IUT Nancy-Charlemagne, 2Ter Bd Charlemagne, 54000 Nancy",
+      "lat": 48.6835098,
+      "long": 6.1594217
+    },
+    "date": "2022-03-24T10:00:00.000Z",
+    "description": "wow",
+    "mail": "test@test.com", // Optionel, l'adresse mail par défaut du propriétaire sera utilisé sir existant
+    "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+    "title": "Test"
+  }
+  ```
+
+### Response Data
+
+Nouvel évènement créé
 
 # `/event/:id`
 
@@ -374,6 +408,7 @@ Retourne l'évènement correspondant au paramètre `id`
   "date": "2022-03-21T16:44:40.000Z",
   "description": "...",
   "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+  "mail": "test@test.com",
   "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
   "title": "Incroyable fête"
 }
@@ -392,6 +427,7 @@ Retourne l'évènement correspondant au paramètre `id`
   "date": "2022-03-23T12:55:49.000Z",
   "description": "desc",
   "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
+  "mail": "test@test.com",
   "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
   "title": "Incroyable fête",
   "updatedAt": "2022-03-23T12:55:49.000Z",
