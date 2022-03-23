@@ -159,7 +159,9 @@ Liste de tous les évènements correspondants
           "updatedAt": "2022-03-23T14:13:04.000Z",
           "username": "michel43"
         }
-      ]
+      ],
+      "comingParticipant": 0,
+      "totalParticipant": 0
     }
   ]
 }
@@ -270,7 +272,9 @@ Liste de tous les évènements correspondants
           "updatedAt": "2022-03-23T14:13:04.000Z",
           "username": "michel43"
         }
-      ]
+      ],
+      "comingParticipant": 0,
+      "totalParticipant": 0
     }
   ]
 }
@@ -286,9 +290,10 @@ Retourne tous les évènements
 
 ### Paramètres
 
-| Clé        | Type    | Description                                         | Exemple         |
-|------------|---------|-----------------------------------------------------|-----------------|
-| embedOwner | boolean | Retourne les données du propriétaire de l'évènement | embedOwner=true |
+| Clé          | Type    | Description                                                          | Exemple           |
+|--------------|---------|----------------------------------------------------------------------|-------------------|
+| participants | boolean | Retourne la liste des participants avec les données des utilisateurs | participants=true |
+| embedOwner   | boolean | Retourne les données du propriétaire de l'évènement                  | embedOwner=true   |
 
 ### Données retournées
 
@@ -306,15 +311,42 @@ Liste de tous les évènements
         "lat": 48.6835098,
         "long": 6.1594217
       },
-      "createdAt": "2022-03-23T14:40:12.000Z",
+      "createdAt": "2022-03-23T14:17:40.000Z",
       "date": "2022-03-24T10:00:00.000Z",
-      "description": "wow",
-      "id": "24876bb5-3a6f-4d08-93c7-214bf889de5a",
-      "mail": "test@test.com",
-      "owner_id": null,
-      "title": "Test",
-      "updatedAt": "2022-03-23T14:40:12.000Z",
-      "owner": null
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut placerat nunc sed odio imperdiet, eget laoreet est condimentum. Fusce fermentum ipsum nibh, mollis tempor mi molestie id.",
+      "id": "0379fc2c-aab4-11ec-8dd1-0242ac150002",
+      "mail": null,
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Atelier",
+      "updatedAt": "2022-03-23T14:17:47.000Z",
+    }
+  ]
+}
+```
+
+`participants=true`
+
+```json
+{
+  "count": 1,
+  "events": [
+    {
+      "coords": {
+        "address": "IUT Nancy-Charlemagne, 2Ter Bd Charlemagne, 54000 Nancy",
+        "lat": 48.6835098,
+        "long": 6.1594217
+      },
+      "createdAt": "2022-03-23T14:17:40.000Z",
+      "date": "2022-03-24T10:00:00.000Z",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut placerat nunc sed odio imperdiet, eget laoreet est condimentum. Fusce fermentum ipsum nibh, mollis tempor mi molestie id.",
+      "id": "0379fc2c-aab4-11ec-8dd1-0242ac150002",
+      "mail": null,
+      "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
+      "title": "Atelier",
+      "updatedAt": "2022-03-23T14:17:47.000Z",
+      "participants": [],
+      "comingParticipant": 0,
+      "totalParticipant": 0
     }
   ]
 }
