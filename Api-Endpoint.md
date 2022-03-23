@@ -117,11 +117,13 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
-      "date": "2022-03-21T16:44:40.000Z",
+      "createdAt": "2022-03-21T16:50:19.000Z",
+      "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
-      "title": "Incroyable fête"
+      "title": "Incroyable fête",
+      "updatedAt": "2022-03-23T12:55:49.000Z"
     }
   ]
 }
@@ -139,17 +141,19 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
-      "date": "2022-03-21T16:44:40.000Z",
+      "createdAt": "2022-03-21T16:50:19.000Z",
+      "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
+      "updatedAt": "2022-03-23T12:55:49.000Z",
       "participants": [
         {
           "comeToEvent": false,
           "createdAt": "2022-03-21T16:44:40.000Z",
           "id": "339768db-a936-11ec-baf8-0242ac160002",
-          "updatedAt": "2022-03-23T09:33:18.000Z",
+          "updatedAt": "2022-03-23T14:13:04.000Z",
           "username": "michel43"
         }
       ]
@@ -189,11 +193,13 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
-      "date": "2022-03-21T16:44:40.000Z",
+      "createdAt": "2022-03-21T16:50:19.000Z",
+      "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
-      "title": "Incroyable fête"
+      "title": "Incroyable fête",
+      "updatedAt": "2022-03-23T12:55:49.000Z"
     }
   ]
 }
@@ -212,17 +218,19 @@ Liste de tous les évènements correspondants
         "lat": 48.688426,
         "long": 6.168987
       },
-      "date": "2022-03-21T16:44:40.000Z",
+      "createdAt": "2022-03-21T16:50:19.000Z",
+      "date": "2022-03-23T12:55:49.000Z",
       "description": "...",
       "id": "fdb8da9e-a936-11ec-baf8-0242ac160002",
       "owner_id": "339768db-a936-11ec-baf8-0242ac160002",
       "title": "Incroyable fête",
+      "updatedAt": "2022-03-23T12:55:49.000Z",
       "participants": [
         {
           "comeToEvent": false,
           "createdAt": "2022-03-21T16:44:40.000Z",
           "id": "339768db-a936-11ec-baf8-0242ac160002",
-          "updatedAt": "2022-03-23T09:33:18.000Z",
+          "updatedAt": "2022-03-23T14:13:04.000Z",
           "username": "michel43"
         }
       ]
@@ -323,6 +331,7 @@ Commentaires de l'évènements correspondant
   "count": 1
 }
 ```
+
 # `/admin`
 
 ## `GET`
