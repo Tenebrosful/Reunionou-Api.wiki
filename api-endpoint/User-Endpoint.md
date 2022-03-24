@@ -125,6 +125,8 @@ Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
 
 ## /:id/restore
 
+*Chemin complet: `/api/user/:id/restore`*
+
 ### `POST`
 
 **Description**
@@ -132,6 +134,8 @@ Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
 Restaure l'utilisateur correspondant au paramètre `id` s'il a été solf-delete
 
 ## /:id/self-event
+
+*Chemin complet: `/api/user/:id/self-event`*
 
 ### `GET`
 
@@ -212,6 +216,8 @@ Liste de tous les évènements correspondants
 ```
 
 ## /:id/joined-event
+
+*Chemin complet: `/api/user/:id/joined-event`*
 
 ### `GET`
 
