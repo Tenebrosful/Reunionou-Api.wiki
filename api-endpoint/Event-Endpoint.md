@@ -127,19 +127,19 @@ Créé un nouvel évènement
 
 Nouvel utilisateur créé
 
-|            Clé            |    Type    |                        Description                        |               Exemple                | Par défaut |        Notes         |
-| :-----------------------: | :--------: | :-------------------------------------------------------: | :----------------------------------: | :--------: | :------------------: |
-|         `coords`          |  `object`  |                Coordonnées de l'évènement                 |                                      |            |                      |
-|     `coords.address`      |  `string`  |             Adresse textuelle de l'évènement              |  3 Rue des Bégonias, Nancy, France   |            |                      |
-|       `coords.lat`        |  `number`  |                  Latitude de l'évènement                  |              48.688426               |            |                      |
-|       `coords.long`       |  `number`  |                 Longitude de l'évènement                  |               6.168987               |            |                      |
-|        `createdAt`        |   `Date`   |              Date de création de l'évènement              |       2022-03-21T16:44:40.000Z       |            |                      |
-|          `date`           |   `Date`   |                     Date l'évènement                      |       2022-03-21T16:44:40.000Z       |            |                      |
-|       `description`       |  `string`  |                Description de l'évènement                 |           Incroyable fête            |   `null`   |                      |
-|          `mail`           |  `string`  |          Adresse mail de contact de l'évènement           |             test@test.fr             |   `null`   |                      |
-|        `owner_id`         |  `string`  |      Id de l'utilisateur propriétaire de l'évènement      | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |                      |
-|          `title`          |  `string`  |                   Titre de l'évènement                    |           Incroyable fête            |            |                      |
-|        `updatedAt`        |   `Date`   |       Date la dernière modification de l'évènement        |       2022-03-21T16:44:40.000Z       |            |                      |
+|       Clé        |   Type   |                   Description                   |               Exemple                | Par défaut | Notes |
+| :--------------: | :------: | :---------------------------------------------: | :----------------------------------: | :--------: | :---: |
+|     `coords`     | `object` |           Coordonnées de l'évènement            |                                      |            |       |
+| `coords.address` | `string` |        Adresse textuelle de l'évènement         |  3 Rue des Bégonias, Nancy, France   |            |       |
+|   `coords.lat`   | `number` |             Latitude de l'évènement             |              48.688426               |            |       |
+|  `coords.long`   | `number` |            Longitude de l'évènement             |               6.168987               |            |       |
+|   `createdAt`    |  `Date`  |         Date de création de l'évènement         |       2022-03-21T16:44:40.000Z       |            |       |
+|      `date`      |  `Date`  |                Date l'évènement                 |       2022-03-21T16:44:40.000Z       |            |       |
+|  `description`   | `string` |           Description de l'évènement            |           Incroyable fête            |   `null`   |       |
+|      `mail`      | `string` |     Adresse mail de contact de l'évènement      |             test@test.fr             |   `null`   |       |
+|    `owner_id`    | `string` | Id de l'utilisateur propriétaire de l'évènement | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |       |
+|     `title`      | `string` |              Titre de l'évènement               |           Incroyable fête            |            |       |
+|   `updatedAt`    |  `Date`  |  Date la dernière modification de l'évènement   |       2022-03-21T16:44:40.000Z       |            |       |
 
 **Exemple**
 
