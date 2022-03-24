@@ -266,6 +266,45 @@ Retourne l'évènement correspondant au paramètre `id`
 
 Supprime l'évènement correspondant au paramètre `id` (soft-delete)
 
+## /:id/participants
+
+*Chemin complet: `/api/event/:id/participants`*
+
+### `GET`
+
+**Description**
+
+Retourne les participants de l'évènement correspondant au paramètre `id`
+
+**Données retournées**
+
+|            Clé            |    Type    |                        Description                        |               Exemple                | Par défaut | Notes |
+| :-----------------------: | :--------: | :-------------------------------------------------------: | :----------------------------------: | :--------: | :---: |
+|          `count`          |  `number`  |                  Nombre de participants                   |                  0                   |            |       |
+|      `participants`       | `object[]` |                  Liste des participants                   |                                      |            |       |
+| `participant.comeToEvent` | `boolean`  |       Présence ou non du participant à l'évènement        |                 true                 |            |       |
+|  `participant.createdAt`  |   `Date`   |         Date de création du compte du participant         |       2022-03-21T16:44:40.000Z       |            |       |
+|     `participant.id`      |  `string`  |                    UUID du participant                    | 339768db-a936-11ec-baf8-0242ac160002 |            |       |
+|  `participant.updatedAt`  |   `Date`   | Date de la dernière modification du compte du participant |       2022-03-21T16:44:40.000Z       |            |       |
+|  `participant.username`   |  `string`  |             Nom d'utilisateur du participant              |              Jean Marc               |            |       |
+
+**Exemple**
+
+```json
+{
+  "count": 1,
+  "participants": [
+    {
+      "comeToEvent": true,
+      "createdAt": "2022-03-21T16:44:40.000Z",
+      "id": "339768db-a936-11ec-baf8-0242ac160002",
+      "updatedAt": "2022-03-24T09:59:16.000Z",
+      "username": "michel43"
+    }
+  ]
+}
+```
+
 ## /:id/comments
 
 *Chemin complet: `/api/event/:id/comments`*
