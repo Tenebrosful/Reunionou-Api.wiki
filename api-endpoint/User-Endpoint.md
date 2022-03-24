@@ -17,7 +17,7 @@ Retourne tous les utilisateurs
 |            Clé            |   Type   |                           Description                            |               Exemple                | Par défaut | Notes |
 | :-----------------------: | :------: | :--------------------------------------------------------------: | :----------------------------------: | :--------: | :---: |
 |          `count`          | `number` |                      Nombre d'utilisateurs                       |                  0                   |            |       |
-|          `users`          | `user[]` |                           Utilisateurs                           |                                      |            |       |
+|          `users`          | `object[]` |                           Utilisateurs                           |                                      |            |       |
 |     `user.createdAt`      |  `Date`  |                Date de création de l'utilisateur                 |       2022-03-21T16:44:40.000Z       |            |       |
 | `user.default_event_mail` | `string` | Adresse mail par défaut utilisé lors de la création d'évènements |            test@gmail.com            |   `null`   |       |
 |         `user.id`         | `string` |                      UUID de l'utilisateur                       | 339768db-a936-11ec-baf8-0242ac160002 |            |       |
