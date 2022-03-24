@@ -50,7 +50,7 @@ Retourne tous les utilisateurs
 
 Créé un nouvel utilisateur
 
-**Body Request**
+**Données du Body**
 
 |      Clé       |   Type   |                           Description                            |    Exemple     | Par défaut |  Notes   |
 | :------------: | :------: | :--------------------------------------------------------------: | :------------: | :--------: | :------: |
@@ -58,17 +58,17 @@ Créé un nouvel utilisateur
 |   `password`   | `string` |                    Mot de passe (non-crypté)                     | incroyablemdp  |            | `Requis` |
 | `default_mail` | `string` | Adresse mail par défaut utilisé lors de la création d'évènements | test@gmail.com |   `null`   |          |
 
-**Request Body Example**
+**Exemple**
 
-  ```json
-  {
-    "default_mail": "test@test.fr",
-    "password": "incroyablemdp",
-    "username": "jean-marc",
-  }
-  ```
+```json
+{
+  "default_mail": "test@test.fr",
+  "password": "incroyablemdp",
+  "username": "jean-marc",
+}
+```
 
-**Response Data**
+**Données retournées**
 
 Nouvel utilisateur créé
 
@@ -163,7 +163,7 @@ Liste de tous les évènements correspondants
 |       `coords.long`       |  `number`  |                 Longitude de l'évènement                  |               6.168987               |            |                      |
 |     `event.createdAt`     |   `Date`   |              Date de création de l'évènement              |       2022-03-21T16:44:40.000Z       |            |                      |
 |       `event.date`        |   `Date`   |                     Date l'évènement                      |       2022-03-21T16:44:40.000Z       |            |                      |
-|    `event.description`    |  `string`  |                Description de l'évènement                 |           Incroyable fête            |            |                      |
+|    `event.description`    |  `string`  |                Description de l'évènement                 |           Incroyable fête            |   `null`   |                      |
 |       `event.mail`        |  `string`  |          Adresse mail de contact de l'évènement           |             test@test.fr             |   `null`   |                      |
 |     `event.owner_id`      |  `string`  |      Id de l'utilisateur propriétaire de l'évènement      | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |                      |
 |       `event.title`       |  `string`  |                   Titre de l'évènement                    |           Incroyable fête            |            |                      |
@@ -247,7 +247,7 @@ Liste de tous les évènements correspondants
 |       `coords.long`       |  `number`  |                  Longitude de l'évènement                  |               6.168987               |            |                      |
 |     `event.createdAt`     |   `Date`   |              Date de création de l'évènement               |       2022-03-21T16:44:40.000Z       |            |                      |
 |       `event.date`        |   `Date`   |                      Date l'évènement                      |       2022-03-21T16:44:40.000Z       |            |                      |
-|    `event.description`    |  `string`  |                 Description de l'évènement                 |           Incroyable fête            |            |                      |
+|    `event.description`    |  `string`  |                 Description de l'évènement                 |           Incroyable fête            |   `null`   |                      |
 |       `event.mail`        |  `string`  |           Adresse mail de contact de l'évènement           |             test@test.fr             |   `null`   |                      |
 |     `event.owner_id`      |  `string`  |      Id de l'utilisateur propriétaire de l'évènement       | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |                      |
 |       `event.title`       |  `string`  |                    Titre de l'évènement                    |           Incroyable fête            |            |                      |
