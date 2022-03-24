@@ -93,17 +93,17 @@ Créé un nouvel évènement
 
 **Données du Body**
 
-|       Clé        |   Type   |           Description            |               Exemple                |            Par défaut             |              Notes              |
-| :--------------: | :------: | :------------------------------: | :----------------------------------: | :-------------------------------: | :-----------------------------: |
-|     `coords`     | `object` |    Coordonnées de l'évènement    |                                      |                                   |            `requis`             |
-| `coords.address` | `string` | Adresse textuelle de l'évènement |  3 Rue des Bégonias, Nancy, France   |                                   |            `requis`             |
-|   `coords.lat`   | `number` |     Latitude de l'évènement      |              48.688426               |                                   |            `requis`             |
-|  `coords.long`   | `number` |     Longitude de l'évènement     |               6.168987               |                                   |            `requis`             |
-|      `date`      |  `Date`  |       Date de l'évènement        |       2022-03-21T16:44:40.000Z       |                                   | `requis` Date future uniquement |
-|     `titre`      | `string` |       Titre de l'évènement       |             Party de ouf             |                                   |            `requis`             |
-|  `description`   | `string` |    Description de l'évènement    |     Party de ouf incroyable wow      |              `null`               |                                 |
-|    `owner_id`    | `string` |       UUID du propriétaire       | 339768db-a936-11ec-baf8-0242ac160002 |              `null`               |                                 |
-|      `mail`      | `string` |     Adresse mail de contact      |           contact@test.fr            | `default_mail` du owner si défini |             `null`              |
+|       Clé        |   Type   |           Description            |               Exemple                | Par défaut |                Notes                |
+| :--------------: | :------: | :------------------------------: | :----------------------------------: | :--------: | :---------------------------------: |
+|     `coords`     | `object` |    Coordonnées de l'évènement    |                                      |            |              `requis`               |
+| `coords.address` | `string` | Adresse textuelle de l'évènement |  3 Rue des Bégonias, Nancy, France   |            |              `requis`               |
+|   `coords.lat`   | `number` |     Latitude de l'évènement      |              48.688426               |            |              `requis`               |
+|  `coords.long`   | `number` |     Longitude de l'évènement     |               6.168987               |            |              `requis`               |
+|      `date`      |  `Date`  |       Date de l'évènement        |       2022-03-21T16:44:40.000Z       |            |   `requis` Date future uniquement   |
+|     `titre`      | `string` |       Titre de l'évènement       |             Party de ouf             |            |              `requis`               |
+|  `description`   | `string` |    Description de l'évènement    |     Party de ouf incroyable wow      |   `null`   |                                     |
+|    `owner_id`    | `string` |       UUID du propriétaire       | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |                                     |
+|      `mail`      | `string` |     Adresse mail de contact      |           contact@test.fr            |   `null`   | `default_mail` du owner si existant |
 
 
 **Exemple**
