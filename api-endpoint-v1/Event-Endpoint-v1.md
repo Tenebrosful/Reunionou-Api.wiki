@@ -335,7 +335,7 @@ Commentaires de l'évènement correspondant
 |    `comment.id`     |  `string`  |                  UUID du commentaire                   | 339768db-a936-11ec-baf8-0242ac160002 |            |                     |
 |  `comment.message`  |  `string`  |                 Message du commentaire                 |          C'était trop cool           |            |                     |
 | `comment.updatedAt` |   `Date`   |    Date de la dernière modification du commentaire     |       2022-03-21T16:44:40.000Z       |            |                     |
-|  `comment.author`   |  `object`  |                 Autheur du commentaire                 |                                      |            |                     |
+|  `comment.author`   |  `object`  |                 Auteur du commentaire                  |                                      |            | `?embedAuthor=true` |
 | `author.createdAt`  |   `Date`   |         Date de création du compte de l'auteur         |       2022-03-21T16:44:40.000Z       |            | `?embedAuthor=true` |
 |     `author.id`     |  `string`  |                    UUID de l'auteur                    | 339768db-a936-11ec-baf8-0242ac160002 |            | `?embedAuthor=true` |
 | `author.updatedAt`  |   `Date`   | Date de la dernière modification du compte de l'auteur |       2022-03-21T16:44:40.000Z       |            | `?embedAuthor=true` |
