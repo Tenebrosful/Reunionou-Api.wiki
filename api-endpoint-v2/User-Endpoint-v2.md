@@ -50,7 +50,7 @@ Retourne tous les utilisateurs
 
 ### `GET`
 
-`Authentification Utilisateur concerné ou Administrateur requise`
+`Authentification Administrateur requise`
 
 **Description**
 
@@ -136,6 +136,42 @@ Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
 |      Clé      |   Type    |                    Description                    |      Exemple       |
 | :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
 | `forceDelete` | `boolean` | Supprime définitivement l'utilisateur (dangereux) | `forceDelete=true` |
+
+## /:id/account
+
+*Chemin complet: `/api/user/:id/account`*
+
+### `GET`
+
+`Authentification Utilisateur concerné ou Administrateur requise`
+
+**Description**
+
+Retourne le compte correspondant au paramètre `id` 
+
+**Données retournées**
+
+|      Clé       |  Type   |                Description                 | Exemple | Par défaut | Notes |
+| :------------: | :-----: | :----------------------------------------: | :-----: | :--------: | :---: |
+|   createdAt    |  Date   |         Date de création du compte         |         |            |       |
+|       id       | string  |               UUID du compte               |         |            |       |
+|   updatedAt    |  Date   | Date de la dernière modification du compte |         |            |       |
+|     login      | string  |              Login du compte               |         |            |       |
+|    isAdmin     | boolean | Indique si le compte est un administrateur |         |            |       |
+| last_connexion |  Date   |  Date de la dernière connexion du compte   |         |            |       |
+
+**Exemple**
+
+```json
+{
+  "createdAt": "2022-03-28T11:17:52.000Z",
+  "id": "8524fa9d-ab7e-11ec-b27d-0242ac160004",
+  "isAdmin": false,
+  "last_connexion": "2022-03-28T11:20:22.000Z",
+  "login": "gerardparmas",
+  "updatedAt": "2022-03-28T11:17:52.000Z"
+}
+```
 
 ## /:id/restore
 
