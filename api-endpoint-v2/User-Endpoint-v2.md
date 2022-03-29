@@ -44,6 +44,21 @@ Retourne tous les utilisateurs
 }
 ```
 
+### `DELETE`
+
+`Authentification Administrateur requise`
+
+**Description**
+
+Supprime tous les utilisateurs inactifs (1 mois et plus) (soft-delete) et soft-delete (dangereux)
+
+**Paramètres**
+
+|      Clé      |   Type    |                    Description                    |      Exemple       |
+| :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
+| `forceDelete` | `boolean` | Supprime définitivement l'utilisateur (dangereux) | `forceDelete=true` |
+
+
 ## /account
 
 *Chemin complet: `/api/user/account`*
