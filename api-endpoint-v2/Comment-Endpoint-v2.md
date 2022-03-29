@@ -16,7 +16,7 @@ Retourne tous les commmentaires
 | :------------: | :-------: | :----------------------------------------------------------------------------------------: | :-----------------: |
 | `embedAuthor`  | `boolean` |                      Retourne les données de l'auteur du commentaire                       | `embedAuthor=true`  |
 |  `embedEvent`  | `boolean` |                     Retourne les données du commentaire de l'évènement                     |  `embedEvent=true`  |
-|  `embedOwner`  | `boolean` |         Retourne les données du propriétaire de l'évènement (requière embedEvent)          |  `embedEvent=true`  |
+|  `embedOwner`  | `boolean` |         Retourne les données du propriétaire de l'évènement (requière embedEvent)          |  `embedOwner=true`  |
 | `participants` | `boolean` | Retourne la liste des participants avec les données des utilisateurs (requière embedEvent) | `participants=true` |
 
 **Données retournées**
