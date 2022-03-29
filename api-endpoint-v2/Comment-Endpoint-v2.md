@@ -4,6 +4,8 @@
 
 ### `GET`
 
+`Authentification Administrateur requise`
+
 **Description**
 
 Retourne tous les commmentaires
@@ -59,9 +61,6 @@ Retourne tous les commmentaires
 |     `participant.id`      |  `string`  |                    UUID du participant                     | 339768db-a936-11ec-baf8-0242ac160002 |            | `?embedEvent=true&participants=true` |
 |  `participant.updatedAt`  |   `Date`   | Date de la dernière modification du compte du participant  |       2022-03-21T16:44:40.000Z       |            | `?embedEvent=true&participants=true` |
 |  `participant.username`   |  `string`  |              Nom d'utilisateur du participant              |              Jean Marc               |            | `?embedEvent=true&participants=true` |
-
-
-
 
 **Exemple**
 
