@@ -277,6 +277,12 @@ Retourne l'évènement correspondant au paramètre `id`
 
 Supprime l'évènement correspondant au paramètre `id` (soft-delete)
 
+**Paramètres**
+
+|      Clé      |   Type    |                    Description                    |      Exemple       |
+| :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
+| `forceDelete` | `boolean` | Supprime définitivement l'évènement (dangereux) | `forceDelete=true` |
+
 ## /:id/participants
 
 *Chemin complet: `/api/event/:id/participants`*
