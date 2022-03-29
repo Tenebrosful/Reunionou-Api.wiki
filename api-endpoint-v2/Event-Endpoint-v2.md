@@ -413,3 +413,93 @@ Commentaires de l'évènement correspondant
   "updatedAt": "2022-03-29T12:30:58.761Z"
 }
 ```
+
+## /:id/join-event
+
+*Chemin complet: `/api/event/:id/join-event`*
+
+### `POST`
+
+**Description**
+
+Inscript un utilisateur non-connecté à l'évènement correspondant au paramètre `id`
+
+**Données du Body**
+
+|      Clé      |   Type   |              Description               | Exemple | Par défaut |  Notes   |
+| :-----------: | :------: | :------------------------------------: | :-----: | :--------: | :------: |
+|  `username`   | `string` |           Nom du participant           |         |            | `requis` |
+| `comeToEvent` | `string` | Indique si le participant vient ou non |         |  `false`   |          |
+
+```json
+{
+    "username": "Gérarzd",
+    "comeToEvent": true
+}
+```
+
+**Données retournées**
+
+Commentaires de l'évènement correspondant
+
+|      Clé      |   Type    |                 Description                  |               Exemple                | Par défaut |                   Notes                   |
+| :-----------: | :-------: | :------------------------------------------: | :----------------------------------: | :--------: | :---------------------------------------: |
+|   `user_id`   | `string`  |               UUID de l'auteur               | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   | `null` si l'utilisateur n'a pas de compte |
+|  `event_id`   | `string`  |             UUID de l'évènement              | 339768db-a936-11ec-baf8-0242ac160002 |            |                                           |
+| `comeToEvent` | `boolean` | Présence ou non du participant à l'évènement |                 true                 |            |                                           |
+|  `username`   | `string`  |              Nom du participant              | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |    `null` si l'utilisateur a un compte    |
+
+**Exemple**
+
+```json
+{
+  "user_id": null,
+  "comeToEvent": true,
+  "event_id": "6bcd888f-5ed2-4d85-9f90-6bd5cd2412e9",
+  "username": "Gérarzd"
+}
+```
+
+## /:id/join-event/auth
+
+*Chemin complet: `/api/event/:id/join-event`*
+
+### `POST`
+
+**Description**
+
+Inscript un utilisateur non-connecté à l'évènement correspondant au paramètre `id`
+
+**Données du Body**
+
+|      Clé      |   Type   |              Description               | Exemple | Par défaut |  Notes   |
+| :-----------: | :------: | :------------------------------------: | :-----: | :--------: | :------: |
+| `comeToEvent` | `string` | Indique si le participant vient ou non |         |  `false`   |          |
+
+```json
+{
+    "comeToEvent": true
+}
+```
+
+**Données retournées**
+
+Commentaires de l'évènement correspondant
+
+|      Clé      |   Type    |                 Description                  |               Exemple                | Par défaut |                   Notes                   |
+| :-----------: | :-------: | :------------------------------------------: | :----------------------------------: | :--------: | :---------------------------------------: |
+|   `user_id`   | `string`  |               UUID de l'auteur               | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   | `null` si l'utilisateur n'a pas de compte |
+|  `event_id`   | `string`  |             UUID de l'évènement              | 339768db-a936-11ec-baf8-0242ac160002 |            |                                           |
+| `comeToEvent` | `boolean` | Présence ou non du participant à l'évènement |                 true                 |            |                                           |
+|  `username`   | `string`  |              Nom du participant              | 339768db-a936-11ec-baf8-0242ac160002 |   `null`   |    `null` si l'utilisateur a un compte    |
+
+**Exemple**
+
+```json
+{
+  "user_id": "6bcd888f-5ef2-4d85-9f90-6bd5cd2412e9",
+  "comeToEvent": true,
+  "event_id": "6bcd888f-5ed2-4d85-9f90-6bd5cd2412e9",
+  "username": null
+}
+```
