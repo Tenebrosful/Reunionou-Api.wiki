@@ -276,3 +276,15 @@ Retourne le commentaire correspondant à l'identifiant `id`.
   }
 }
 ```
+
+### `DELETE`
+
+**Description**
+
+Supprime le commentaire correspondant au paramètre `id` (soft-delete)
+
+**Paramètres**
+
+|      Clé      |   Type    |                    Description                    |      Exemple       |
+| :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
+| `forceDelete` | `boolean` | Supprime définitivement le commentaire (dangereux) | `forceDelete=true` |
