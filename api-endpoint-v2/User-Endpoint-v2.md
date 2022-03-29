@@ -44,6 +44,49 @@ Retourne tous les utilisateurs
 }
 ```
 
+## /account
+
+*Chemin complet: `/api/user/account`*
+
+### `GET`
+
+`Authentification Utilisateur concerné ou Administrateur requise`
+
+**Description**
+
+Retourne la liste de tous les comptes utilisateurs
+
+**Données retournées**
+
+|            Clé             |   Type   |                Description                 | Exemple | Par défaut | Notes |
+| :------------------------: | :------: | :----------------------------------------: | :-----: | :--------: | :---: |
+|           count            |  number  |             Nombre de comptes              |    0    |            |       |
+|        userAccounts        | object[] |            Comptes utilisateurs            |         |            |       |
+|   userAccount.createdAt    |   Date   |         Date de création du compte         |         |            |       |
+|       userAccount.id       |  string  |               UUID du compte               |         |            |       |
+|   userAccount.updatedAt    |   Date   | Date de la dernière modification du compte |         |            |       |
+|     userAccount.login      |  string  |              Login du compte               |         |            |       |
+|    userAccount.isAdmin     | boolean  | Indique si le compte est un administrateur |         |            |       |
+| userAccount.last_connexion |   Date   |  Date de la dernière connexion du compte   |         |            |       |
+
+**Exemple**
+
+```json
+{
+  "count": 1,
+  "userAccounts": [
+    {
+      "createdAt": "2022-03-28T11:17:52.000Z",
+      "id": "8524fa9d-ab7e-11ec-b27d-0242ac160004",
+      "isAdmin": false,
+      "last_connexion": "2022-03-28T11:20:22.000Z",
+      "login": "gerardparmas",
+      "updatedAt": "2022-03-28T11:17:52.000Z"
+    }
+  ]
+}
+```
+
 ## /:id
 
 *Chemin complet: `/api/user/:id`*
