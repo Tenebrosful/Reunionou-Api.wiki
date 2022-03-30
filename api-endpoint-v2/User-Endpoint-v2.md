@@ -152,6 +152,32 @@ Supprime l'utilisateur correspondant au paramètre `id` (soft-delete)
 | :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
 | `forceDelete` | `boolean` | Supprime définitivement l'utilisateur (dangereux) | `forceDelete=true` |
 
+### `PATCH`
+
+`Authentification Utilisateur concerné ou Administrateur requise`
+
+**Description**
+
+Met à jour les informations de l'utilisateur correspondant au paramètre `id`
+
+**Données du Body**
+
+|      Clé       |   Type   |       Description        |    Exemple     | Par défaut | Notes |
+| :------------: | :------: | :----------------------: | :------------: | :--------: | :---: |
+|    `login`     | `string` |    Login de connexion    |    bernar52    |            |       |
+|   `password`   | `string` |       Mot de passe       | Incroyablemdp  |            |       |
+|   `username`   | `string` | Latitude de l'évènement  |  Jean Bernard  |            |       |
+| `default_mail` | `string` | Longitude de l'évènement | test@gamil.com |            |       |
+
+```json
+{
+  "login": "bernard52",
+  "password": "Incroyablemdp",
+  "username": "Jean Bernard",
+  "default_mail": "test@gamil.com"
+}
+```
+
 ## /:id/account
 
 *Chemin complet: `/api/user/:id/account`*
