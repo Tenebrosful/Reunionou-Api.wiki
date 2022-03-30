@@ -59,6 +59,45 @@ Supprime tous les utilisateurs inactifs (1 mois et plus) (soft-delete) et soft-d
 | :-----------: | :-------: | :-----------------------------------------------: | :----------------: |
 | `forceDelete` | `boolean` | Supprime définitivement l'utilisateur (dangereux) | `forceDelete=true` |
 
+## /autocomplete
+
+*Chemin complet: `/api/event`*
+
+### `GET`
+
+**Description**
+
+Retourne une liste des utilisateurs correspondant à la recherche (8 max)
+
+**Paramètres**
+
+|  Clé  |   Type   | Description | Exemple  |
+| :---: | :------: | :---------: | :------: |
+|  `q`  | `string` |  Recherche  | `q=jean` |
+
+**Données retournées**
+
+|       Clé       |    Type    |             Description             |               Exemple                | Par défaut | Notes |
+| :-------------: | :--------: | :---------------------------------: | :----------------------------------: | :--------: | :---: |
+|     `count`     |  `number`  | Nombre d'utilisateurs correspondant |                  0                   |            |       |
+|     `users`     | `object[]` |            Utilisateurs             |                                      |            |       |
+|    `user.id`    |  `string`  |        UUID de l'utilisateur        | 339768db-a936-11ec-baf8-0242ac160002 |            |       |
+| `user.username` |  `string`  |          Nom d'utilisateur          |               michel43               |            |       |
+
+
+**Exemple**
+
+```json
+{
+  "count": 1,
+  "users": [
+    {
+      "id": "339768db-a936-11ec-baf8-0242ac160002",
+      "username": "michel43"
+    }
+  ]
+}
+```
 
 ## /account
 
