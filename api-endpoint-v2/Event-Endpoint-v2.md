@@ -515,3 +515,25 @@ Commentaires de l'évènement correspondant
   "username": null
 }
 ```
+
+## /:id/invite-event/:user_id
+
+*Chemin complet: `/api/event/:id/join-event/user_id`*
+
+### `POST`
+
+**Description**
+
+Inscript un utilisateur `user_id` à l'évènement correspondant au paramètre `id`
+
+**Données du Body**
+
+|      Clé      |   Type   |              Description               | Exemple | Par défaut | Notes |
+| :-----------: | :------: | :------------------------------------: | :-----: | :--------: | :---: |
+| `comeToEvent` | `string` | Indique si le participant vient ou non |         |  `false`   |       |
+
+```json
+{
+    "comeToEvent": true
+}
+```
