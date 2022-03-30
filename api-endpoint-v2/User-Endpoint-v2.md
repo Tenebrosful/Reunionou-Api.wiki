@@ -162,12 +162,13 @@ Met à jour les informations de l'utilisateur correspondant au paramètre `id`
 
 **Données du Body**
 
-|      Clé       |   Type   |       Description        |    Exemple     | Par défaut | Notes |
-| :------------: | :------: | :----------------------: | :------------: | :--------: | :---: |
-|    `login`     | `string` |    Login de connexion    |    bernar52    |            |       |
-|   `password`   | `string` |       Mot de passe       | Incroyablemdp  |            |       |
-|   `username`   | `string` | Latitude de l'évènement  |  Jean Bernard  |            |       |
-| `default_mail` | `string` | Longitude de l'évènement | test@gamil.com |            |       |
+|         Clé         |   Type   |       Description        |        Exemple         | Par défaut | Notes |
+| :-----------------: | :------: | :----------------------: | :--------------------: | :--------: | :---: |
+|       `login`       | `string` |    Login de connexion    |        bernar52        |            |       |
+|     `password`      | `string` |       Mot de passe       |     Incroyablemdp      |            |       |
+|     `username`      | `string` | Latitude de l'évènement  |      Jean Bernard      |            |       |
+|   `default_mail`    | `string` | Longitude de l'évènement |     test@gamil.com     |            |       |
+| `profile_image_url` | `string` |           URL            | www.test.com/image.png |            |       |
 
 ```json
 {
